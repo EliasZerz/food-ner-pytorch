@@ -1,13 +1,13 @@
-import pandas as pd
 from datasets import load_dataset
 
-dataset = load_dataset("kanak8278/food_recipe_ner_v1")
+ds = load_dataset("dmargutierrez/TASTESet")
+print(ds)
 
+# Choose the best available split to inspect.
+split_name = "train"
+if split_name not in ds:
+    split_name = "validation" if "validation" in ds else list(ds.keys())[0]
 
-# print(dataset)
-print('-----------------------------')
+print(ds[split_name].features)
+print(ds[split_name][0])
 
-# print(dataset["train"][0])
-
-print('-----------------------------')
-print(dataset["train"].features["ner_tags"])
