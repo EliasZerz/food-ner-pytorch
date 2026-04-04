@@ -1,1 +1,6 @@
 datasets
+torch
+transformers
+seqeval
+numpy
+gradio

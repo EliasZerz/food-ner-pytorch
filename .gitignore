@@ -1,0 +1,2 @@
+# Trained checkpoints (large; regenerate with python train.py)
+saved_model/
