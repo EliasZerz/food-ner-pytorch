@@ -1,0 +1,21 @@
+{
+  "B-COLOR": 11,
+  "B-FOOD": 1,
+  "O": 0,
+  "B-PROCESS": 7,
+  "I-PROCESS": 8,
+  "I-FOOD": 2,
+  "B-PHYSICAL_QUALITY": 9,
+  "B-QUANTITY": 3,
+  "B-UNIT": 5,
+  "I-QUANTITY": 4,
+  "B-TASTE": 13,
+  "B-PURPOSE": 15,
+  "I-PURPOSE": 16,
+  "I-UNIT": 6,
+  "I-PHYSICAL_QUALITY": 10,
+  "I-TASTE": 14,
+  "B-PART": 17,
+  "I-COLOR": 12,
+  "I-PART": 18
+}
